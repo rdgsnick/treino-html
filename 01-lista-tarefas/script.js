@@ -28,3 +28,40 @@ O usuário digita uma tarefa e clica no botão para adicioná-la.
 Cada tarefa recebe um botão de remover, que exclui
 individualmente o item da lista.
 */
+
+/*
+FUNCIONALIDADE:
+Adiciona tarefas em uma lista e permite removê-las.
+
+FUNÇÕES E MÉTODOS:
+
+- getElementById():
+  Procura um elemento HTML pelo seu ID.
+
+- .value:
+  Pega o conteúdo digitado no input.
+
+- .trim():
+  Remove espaços vazios do começo e do final do texto.
+
+- createElement():
+  Cria um novo elemento HTML pelo JavaScript.
+
+- createTextNode():
+  Cria um texto que pode ser inserido dentro de um elemento.
+
+- addEventListener():
+  Aguarda um evento acontecer, como um clique.
+
+- append():
+  Adiciona elementos ou textos dentro de outro elemento.
+
+- appendChild():
+  Adiciona um elemento HTML dentro de outro.
+
+- remove():
+  Remove um elemento da página.
+
+- return:
+  Encerra a função e pode devolver um resultado.
+*/

@@ -21,3 +21,29 @@ Se a nota for maior ou igual a 7, o aluno é aprovado.
 Caso contrário, é reprovado.
 Também verifica se a nota está entre 0 e 10.
 */
+
+/*
+FUNCIONALIDADE:
+Verifica se um aluno foi aprovado ou reprovado.
+
+FUNÇÕES E MÉTODOS:
+
+- Number():
+  Converte a nota digitada para número.
+
+- if:
+  Executa um código caso uma condição seja verdadeira.
+
+- else if:
+  Verifica outra condição caso a primeira não seja verdadeira.
+
+- else:
+  Executa um código quando nenhuma condição anterior
+  foi atendida.
+
+- .textContent:
+  Altera o texto exibido na página.
+
+- addEventListener():
+  Aguarda o clique no botão para executar a função.
+*/
